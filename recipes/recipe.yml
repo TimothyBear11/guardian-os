@@ -51,6 +51,7 @@ modules:
         # Desktop Environments & Portals
         - umbriel-nightly
         - noctalia
+        - luciole-nightly
         - xdg-desktop-portal
         - xdg-desktop-portal-gtk
         - xdg-desktop-portal-gnome
