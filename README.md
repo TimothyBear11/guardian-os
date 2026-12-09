@@ -41,9 +41,7 @@ rpm-ostree rebase ostree-unverified-registry:ghcr.io/timothybear11/guardian-os:l
 🤝 Special Thanks
 
 A special thanks goes out to the BlueBuild community and the maintainers of Umbriel and Noctalia for providing the modular architecture and tooling that made this setup possible.
-👤 Author
-
-Timothy Brian Criddle (T-Bear)
+👤 Author: Timothy Brian Criddle (T-Bear)
 
 Software Development Student @ Boot.dev
 
