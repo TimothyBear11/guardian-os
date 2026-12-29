@@ -237,6 +237,7 @@ modules:
         - uupd.timer
         - greetd.service
         - accounts-daemon.service
+        - tailscaled
       disabled:
         - dnf-makecache.timer
 
