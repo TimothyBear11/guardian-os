@@ -111,6 +111,7 @@ modules:
         - ffmpeg
         - elisa
         - goofcord
+        - tailscale
 
     remove:
       auto-remove: true
