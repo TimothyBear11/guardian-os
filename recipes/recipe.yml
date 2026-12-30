@@ -112,6 +112,8 @@ modules:
         - elisa
         - goofcord
         - tailscale
+        - gnome-keyring
+        - gnome-keyring-pam
 
     remove:
       auto-remove: true
